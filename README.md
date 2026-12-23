@@ -42,6 +42,7 @@ A LPF allows frequencies from 0 to higher cut of frequency, fH. At fH the gain i
 
 # MODEL GRAPH :
 <img width="1005" height="488" alt="image" src="https://github.com/user-attachments/assets/04b8a789-725b-498c-909a-24f3d535bdb1" />
+<img width="1600" height="1121" alt="image" src="https://github.com/user-attachments/assets/126091a4-830b-4f88-8b50-a41f737f2a1d" />
 
 # PRACTICAL GRPAH:
 PASTE UR GRAPH HERE
@@ -53,20 +54,9 @@ The frequency at which the magnitude of the gain is 0.707 times the maximum valu
 <img width="888" height="474" alt="image" src="https://github.com/user-attachments/assets/6d46ac56-0e63-434c-b670-627d5ae6b61a" />
 
 # TABULATION:
-| S.No | Frequency (Hz) | Output Voltage (Volts) | Gain = 20 log (Vo/Vi) (dB) |
-|------|----------------|------------------------|----------------------------|
-| 1    |                |                        |                            |
-| 2    |                |                        |                            |
-| 3    |                |                        |                            |
-| 4    |                |                        |                            |
-| 5    |                |                        |                            |
-| 6    |                |                        |                            |
-| 7    |                |                        |                            |
-| 8    |                |                        |                            |
-| 9    |                |                        |                            |
-| 10   |                |                        |                            |
-| 11   |                |                        |                            |
-| 12   |                |                        |                            |
+
+<img width="1024" height="1268" alt="image" src="https://github.com/user-attachments/assets/c5ac36b3-2f6e-4db2-b54a-632acecadce8" />
+
 
 # MODEL GRAPH :
 <img width="913" height="559" alt="image" src="https://github.com/user-attachments/assets/e5dd4a94-c844-4c4c-889b-7631e30407e6" />
@@ -83,23 +73,13 @@ A band pass filter has a pass band between two cutoff frequencies fH and fL such
 <img width="1068" height="446" alt="image" src="https://github.com/user-attachments/assets/69fd757e-29c8-44c2-abf1-9dda78f9ce09" />
 
 # TABULATION:
-| S.No | Frequency (Hz) | Output Voltage (Volts) | Gain = 20 log (Vo/Vi) (dB) |
-|------|----------------|------------------------|----------------------------|
-| 1    |                |                        |                            |
-| 2    |                |                        |                            |
-| 3    |                |                        |                            |
-| 4    |                |                        |                            |
-| 5    |                |                        |                            |
-| 6    |                |                        |                            |
-| 7    |                |                        |                            |
-| 8    |                |                        |                            |
-| 9    |                |                        |                            |
-| 10   |                |                        |                            |
-| 11   |                |                        |                            |
-| 12   |                |                        |                            |
+<img width="1501" height="1600" alt="image" src="https://github.com/user-attachments/assets/cd5c1e30-4c9b-4619-b0f0-3c0bdc268fa7" />
+
 
 # MODEL GRAPH :
 <img width="1055" height="537" alt="image" src="https://github.com/user-attachments/assets/1b24ba4f-6fd5-4e79-96c7-5a913eff0217" />
+
+<img width="1600" height="1134" alt="image" src="https://github.com/user-attachments/assets/c89c39dd-4576-4185-8a76-aa881b8cd5eb" />
 
 # PRACTICAL GRPAH:
 PASTE UR GRAPH HERE
